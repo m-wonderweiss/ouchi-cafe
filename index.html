@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#133c34">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAD3ElEQVR4nO3dwW3jSBRFUXZjUpg0vOt1Z+MEHIcTcFiOaBYEDMH2U/dQVNX/pXP2NFjUZZEoifSPf3//2uA7P2fvAHWJg0gcROIgEgeROIjEQSQOInEQiYNIHETiIBIHkTiIxEEkDiJxEImDSBxE4iASB5E4iMRBJA4icRCJg0gcRO3jeH99fn997rVtF//M3oHjbvlsZm3bS9eZQxkDNJ45dk8vb+227aLlzPFx+h74hGZt21HLOBijXxymjWH6xcEw4iASB1GzONxwjNQsDkYSB5E4iMRBJA4icRCJg0gcROIgahbHxwLlgV9kzdq2r2ZxMJI4iMRB1C8Otx3D9IuDYVrGYfIYo2UclzwOeT9d4/As0wBd49i27enl7fBHNWvbXn74j9QkjWcO7k0cROIgEgeROIjEQdT1zT4FVyfXW/zotM5RMIhkjVB6xNEoi0vdE6keR9MsLvVNpG4cC2RxqWMiReP4YxkFj/W5+3z512YNtmIcV45ywSa+OmX/v/0jg4dfLo50ZFtkcenGgVQ4Q2rFUeF0OdfhEV2/SI05JoVWSNcrYwv7f/u99pi79Sozx9fRds/ik8MDnHh9KRHH8mXsbhzm+Jm10GWF6+50hbpi/szxINPG7pTBDjti5WaOhcvYuo1uchyLrZEfcMuDd7f8kb9Ra+bodWIdc8oY11/nMG3sTjkO9ziYhWaOR5g2dl0mj0JxUI041nH6lWVaHJ9G8jjXlN2n8R77XO990MwcROIgEgeROIjEQSQOInEQiaOxe385JY51nL4mJg4icXQ14AcP4ljEPb5nEUdLY34nNS2OU76W7OuWL6Uf99fn1NH1hXGPafBDb4Vmjse5shwb6fjHIWfOHE8vb48TxBXXP+CJD1LXuqy8vz4v/3vBvzwfKrz4avJlZfkU/ujYEVj/oaZvrX2hOWV0w86o+XEMe/JzutvXJwb/B7Fa9xx869FfNbn8Wzo6DrBKHNuiL4zbOo9r/j3Hh/GvNRqgbxlbqZlj5yW1dZSLY6vx8t5bdN//DxXj2GqsD/5fHff5uqJxbP3vNj5pV8ZWOY7dAol0zGJXPY5d00T6ZrHrEceuUSLds9h1iuNSwVDWCOJS1zgYoNAKKdWIg0gcROIgEgeROIjEQXTH35AWXKdayfrPrVCZOIjEQeS7FSIzB5E4iMRBJA4icRCJg0gcROIgEgeROIjEQSQOInEQiYNIHETiIBIHkTiIxEEkDiJxEImDSBxE4iASB5E4iMRBJA4icRCJg0gcROIgEgeROIjEQSQOInEQiYNIHETiIBIHkTiIxEEkDiJxEImD6D8Ny1xakg720QAAAABJRU5ErkJggg==">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>おうちカフェ | ラテ引換券</title>
+<style>
+:root{color-scheme:light;--paper:#f7f3eb;--ink:#20372e;--green:#153f35;--gold:#e7cc9b;--muted:#656b62;--line:#ded9cf}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;font-size:16px;line-height:1.6}button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}button:focus-visible{outline:3px solid #b27b38;outline-offset:4px}.shell{max-width:520px;margin:auto;padding:max(24px,env(safe-area-inset-top)) 22px max(28px,env(safe-area-inset-bottom))}.top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px}.brand{font-family:Georgia,serif;letter-spacing:.18em;font-size:14px;font-weight:700}.season{font-family:Georgia,serif;font-size:14px;color:var(--muted);font-style:italic}.intro{margin:23px 0 20px}h1{font-size:29px;letter-spacing:.065em;line-height:1.4;margin:0 0 4px;font-weight:650}.intro p{margin:0;color:var(--muted);font-size:15px}.ticket{position:relative;border-radius:17px;background:linear-gradient(135deg,#1d5344,#12392f 75%);box-shadow:0 10px 25px #183b3023;color:#fff;padding:23px 24px 17px;overflow:hidden}.ticket-upper{display:flex;justify-content:space-between;align-items:center;color:var(--gold)}.ticket-label{letter-spacing:.2em;font-family:Georgia,serif;font-size:13px}.serial{font-size:14px;font-variant-numeric:tabular-nums}.count{display:flex;align-items:baseline;gap:7px;margin-top:16px;line-height:1.12}.count>span:first-child{font-family:Georgia,serif;font-size:76px;font-weight:400;letter-spacing:-.04em;font-variant-numeric:tabular-nums}.count-unit{font-size:18px;color:#e5e8df}.count-label{font-size:15px;color:#e0e9e0;margin:6px 0 20px}.motif{position:absolute;width:97px;right:25px;top:63px;color:var(--gold);opacity:.86}.perforation{border-top:1px dashed #cbbd9866;position:relative;margin:0 -24px}.perforation:before,.perforation:after{content:"";position:absolute;top:-9px;width:18px;height:18px;border-radius:50%;background:var(--paper)}.perforation:before{left:-9px}.perforation:after{right:-9px}.ticket-bottom{display:flex;justify-content:space-between;color:#e7dcc8;font-size:13px;padding-top:15px}.redeem{margin:18px 0 28px;text-align:center}.redeem button,.primary{width:100%;border:0;border-radius:12px;min-height:56px;background:var(--green);color:white;font-weight:650;letter-spacing:.05em}.redeem button:active,.primary:active{transform:scale(.985)}.redeem button:disabled{background:#979d90;cursor:default}.redeem p{font-size:13px;color:var(--muted);margin:8px 0 0}.section-heading{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}h2{font-size:18px;margin:0;font-weight:650}.section-heading>span{font-size:14px;color:var(--muted)}.ticket-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}.mini{border:1px solid #b8c4b5;border-radius:9px;background:#e8efe4;min-height:49px;color:#194436;position:relative;font-family:Georgia,serif;font-size:18px;display:flex;align-items:center;justify-content:center}.mini.used{background:#eae7df;border-color:#ded9cd;color:#8b8b82;text-decoration:line-through}.mini:not(.used):active{background:#d7e4d7}.legend{display:flex;justify-content:center;gap:19px;margin-top:13px;font-size:13px;color:var(--muted)}.legend span{display:flex;align-items:center;gap:7px}.legend i{height:10px;width:10px;border-radius:3px;display:inline-block}.unused-dot{background:#d1dfcf;border:1px solid #98ae96}.used-dot{background:#ded9cd;border:1px solid #c2bcac}.history{margin-top:29px}.history ul{list-style:none;padding:0;margin:8px 0}.history li{display:flex;justify-content:space-between;gap:8px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}.history time{color:var(--muted)}footer{text-align:center;color:#6d7167;margin-top:35px;padding-top:22px;border-top:1px solid var(--line);line-height:1.9;font-size:15px}footer small{display:block;margin-top:12px;font-size:12px;color:#787c72}dialog{color:var(--ink);background:var(--paper);border:0;border-radius:20px;padding:24px;width:min(90%,380px);box-shadow:0 20px 70px #0004;text-align:center}dialog::backdrop{background:#152a23a0}dialog form{margin:0}dialog h2{font-size:22px;margin:12px 0}dialog p{color:var(--muted);font-size:15px;margin:10px 0 22px}.dialog-kicker{font:14px Georgia,serif;letter-spacing:.15em;color:#996a34}.secondary{width:100%;background:transparent;border:0;color:var(--green);padding:14px 5px}.check{margin:auto;display:grid;place-items:center;width:64px;height:64px;border-radius:50%;font-size:32px;background:#e0e9db;color:var(--green)}#status{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);width:min(90%,380px);padding:12px;border-radius:10px;background:var(--green);color:white;text-align:center;display:none}#status.visible{display:block}@media(max-width:340px){.shell{padding-left:14px;padding-right:14px}.ticket{padding-left:19px;padding-right:19px}.ticket-grid{gap:7px}.motif{width:75px}.count>span:first-child{font-size:64px}}@media(min-width:700px){.shell{padding-top:45px}}
+
+#brand{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;touch-action:manipulation}.restore-list{display:grid;gap:8px;max-height:42vh;overflow:auto}.restore-item{display:flex;align-items:center;justify-content:space-between;border:1px solid #b8c4b5;border-radius:9px;padding:10px 12px;background:#e8efe4;color:var(--green);text-align:left;font-size:15px}.restore-item span:last-child{font-size:13px;color:var(--muted)}
+
+.christmas-message{font-family:Georgia,serif;font-size:23px;color:#153f35;font-style:italic;letter-spacing:.015em}
+
+</style>
+
+</head>
+<body>
+<main class="shell">
+  <header class="top"><span class="brand" id="brand">HOME CAFÉ</span><span class="season">Christmas 2026</span></header>
+  <section class="intro"><h1>おうちカフェ</h1><p>今日は、どんなラテにしよう？</p></section>
+  <section class="ticket" aria-label="ラテ引換券">
+    <div class="ticket-upper"><span class="ticket-label">LATTE TICKET</span><span class="serial" id="serial">No. 01</span></div>
+    <div class="motif" aria-hidden="true"><svg viewBox="0 0 100 90" fill="none"><path d="M18 37h57v18c0 14-12 24-28 24S18 69 18 55V37Zm57 5h5c13 0 13 18 0 18h-6M10 81h76M33 10c-9 8 9 11 0 21M49 5c-9 8 9 11 0 21M65 10c-9 8 9 11 0 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div class="count"><span id="remaining">15</span><span class="count-unit">/ 15 枚</span></div>
+    <div class="count-label">残りの引換券</div>
+    <div class="perforation"></div>
+    <div class="ticket-bottom"><span>お好きなラテ1杯</span><span>有効期限なし</span></div>
+  </section>
+  <div class="redeem"><button id="redeem" type="button" disabled>チケットを使う</button><p id="hint">ラテ係に画面を見せてからタップ</p></div>
+  <section class="book"><div class="section-heading"><h2>チケット一覧</h2><span id="usedCount">0 枚使用済み</span></div>
+    <div id="tickets" class="ticket-grid" aria-label="15枚のチケット">
+      <button class="mini" type="button" disabled aria-label="チケット 01 未使用">01</button>
+      <button class="mini" type="button" disabled aria-label="チケット 02 未使用">02</button>
+      <button class="mini" type="button" disabled aria-label="チケット 03 未使用">03</button>
+      <button class="mini" type="button" disabled aria-label="チケット 04 未使用">04</button>
+      <button class="mini" type="button" disabled aria-label="チケット 05 未使用">05</button>
+      <button class="mini" type="button" disabled aria-label="チケット 06 未使用">06</button>
+      <button class="mini" type="button" disabled aria-label="チケット 07 未使用">07</button>
+      <button class="mini" type="button" disabled aria-label="チケット 08 未使用">08</button>
+      <button class="mini" type="button" disabled aria-label="チケット 09 未使用">09</button>
+      <button class="mini" type="button" disabled aria-label="チケット 10 未使用">10</button>
+      <button class="mini" type="button" disabled aria-label="チケット 11 未使用">11</button>
+      <button class="mini" type="button" disabled aria-label="チケット 12 未使用">12</button>
+      <button class="mini" type="button" disabled aria-label="チケット 13 未使用">13</button>
+      <button class="mini" type="button" disabled aria-label="チケット 14 未使用">14</button>
+      <button class="mini" type="button" disabled aria-label="チケット 15 未使用">15</button>
+    </div>
+    <div class="legend"><span><i class="unused-dot"></i>未使用</span><span><i class="used-dot"></i>使用済み</span></div>
+  </section>
+  <section id="historySection" class="history" hidden><h2>利用履歴</h2><ul id="history"></ul></section>
+  <footer><strong class="christmas-message">Merry Christmas!</strong><br>あたたかいラテと、ほっとする時間を。<br>ラテ係より。<small>引換状況はこの端末に保存されます。</small></footer>
+</main>
+<dialog id="confirm"><form method="dialog"><span class="dialog-kicker">LATTE TICKET</span><h2 id="confirmTitle">チケットを使いますか？</h2><p id="confirmText">ラテを1杯受け取ったら、使用済みにしてください。</p><button type="button" id="confirmUse" class="primary">使用済みにする</button><button value="cancel" class="secondary">キャンセル</button></form></dialog>
+<dialog id="receipt"><form method="dialog"><div class="check" aria-hidden="true">✓</div><h2>ご利用ありがとう</h2><p id="receiptText">チケットを使用しました。</p><button class="primary" value="close">閉じる</button></form></dialog>
+<dialog id="manage"><form method="dialog"><span class="dialog-kicker">STAFF ONLY</span><h2>チケットの復元</h2><p>誤って使ったチケットを選んでください。</p><div id="restoreList" class="restore-list"></div><p id="restoreEmpty" hidden>使用済みのチケットはありません。</p><button value="close" class="secondary">閉じる</button></form></dialog>
+<dialog id="restoreConfirm"><form method="dialog"><h2 id="restoreTitle">チケットを戻しますか？</h2><p>未使用に戻し、利用履歴から取り消します。</p><button type="button" id="restoreYes" class="primary">未使用に戻す</button><button value="cancel" class="secondary">キャンセル</button></form></dialog>
+<div id="status" role="status" aria-live="polite"></div>
+<script>
+'use strict';
+const KEY='home-cafe-ticket-2026-v1', TOTAL=15;
+const $=id=>document.getElementById(id);
+let entries=[], selected=null, available=true;
+function read(){
+  try {
+    const raw=localStorage.getItem(KEY);
+    if(!raw)return [];
+    const parsed=JSON.parse(raw);
+    if(!Array.isArray(parsed))throw Error('invalid');
+    return parsed.filter((e,i,a)=>Number.isInteger(e.id)&&e.id>=1&&e.id<=TOTAL&&typeof e.at==='string'&&!Number.isNaN(Date.parse(e.at))&&a.findIndex(x=>x.id===e.id)===i);
+  }catch(e){available=false;return []}
+}
+const fmt=n=>String(n).padStart(2,'0');
+const next=()=>Array.from({length:TOTAL},(_,i)=>i+1).find(n=>!entries.some(e=>e.id===n));
+function render(){
+  const remain=TOTAL-entries.length;
+  $('remaining').textContent=remain;
+  $('usedCount').textContent=entries.length+' 枚使用済み';
+  $('serial').textContent=remain?'No. '+fmt(next()):'COMPLETE';
+  $('redeem').disabled=!remain||!available;
+  $('redeem').textContent=remain?'チケットを使う':'すべて使用済み';
+  $('hint').textContent=!available?'保存データを読み込めません。操作を中止しました。':remain?'ラテ係に画面を見せてからタップ':'15杯のラテ、ご利用ありがとう。';
+  $('tickets').replaceChildren();
+  for(let n=1;n<=TOTAL;n++){
+    const e=entries.find(e=>e.id===n), b=document.createElement('button');
+    b.type='button';b.className='mini'+(e?' used':'');b.textContent=fmt(n);b.disabled=!!e||!available;
+    b.setAttribute('aria-label','チケット '+fmt(n)+(e?' 使用済み':' 未使用'));
+    b.addEventListener('click',()=>openConfirm(n));$('tickets').append(b);
+  }
+  $('historySection').hidden=!entries.length;
+  $('history').replaceChildren();
+  [...entries].sort((a,b)=>b.at.localeCompare(a.at)).forEach(e=>{
+    const li=document.createElement('li'),label=document.createElement('span'),time=document.createElement('time');
+    label.textContent='No. '+fmt(e.id)+'　ラテ1杯';time.dateTime=e.at;
+    time.textContent=new Date(e.at).toLocaleString('ja-JP',{year:'numeric',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'});
+    li.append(label,time);$('history').append(li);
+  });
+}
+function openConfirm(n){
+  if(!available||!n||entries.some(e=>e.id===n))return;
+  selected=n;$('confirmTitle').textContent='No. '+fmt(n)+' を使いますか？';$('confirm').showModal();
+}
+function redeem(){
+  const id=selected;if(!id||!available)return;
+  entries=read();
+  if(!available||entries.some(e=>e.id===id)){$('confirm').close();render();return;}
+  const updated=[...entries,{id,at:new Date().toISOString()}];
+  try{localStorage.setItem(KEY,JSON.stringify(updated));}
+  catch(e){$('status').textContent='保存できませんでした。チケットは使用していません。';$('status').classList.add('visible');setTimeout(()=>$('status').classList.remove('visible'),5000);return;}
+  entries=updated;selected=null;$('confirm').close();render();
+  $('receiptText').textContent='No. '+fmt(id)+' 使用済み · 残り '+(TOTAL-entries.length)+' 枚';
+  $('receipt').showModal();
+}
+entries=read();render();
+$('redeem').addEventListener('click',()=>openConfirm(next()));
+$('confirmUse').addEventListener('click',redeem);
+$('confirm').addEventListener('close',()=>{selected=null;});
+window.addEventListener('storage',e=>{if(e.key===KEY){entries=read();render();}});
+
+// Hidden correction menu: press the wordmark for 10 seconds.
+let holdTimer=null, holdOrigin=null, restoreId=null;
+function endHold(){clearTimeout(holdTimer);holdTimer=null;holdOrigin=null;}
+function openManage(){
+  if(!available)return;
+  entries=read();render();
+  if(!available)return;
+  const list=$('restoreList');list.replaceChildren();
+  $('restoreEmpty').hidden=entries.length>0;
+  [...entries].sort((a,b)=>b.at.localeCompare(a.at)).forEach(e=>{
+    const btn=document.createElement('button'),name=document.createElement('span'),date=document.createElement('span');
+    btn.type='button';btn.className='restore-item';
+    name.textContent='No. '+fmt(e.id);
+    date.textContent=new Date(e.at).toLocaleString('ja-JP',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'});
+    btn.append(name,date);btn.addEventListener('click',()=>{
+      restoreId=e.id;$('restoreTitle').textContent='No. '+fmt(e.id)+' を戻しますか？';
+      $('restoreConfirm').showModal();
+    });list.append(btn);
+  });
+  if(!$('manage').open)$('manage').showModal();
+}
+$('brand').addEventListener('pointerdown',e=>{
+  if(e.button!==0)return;
+  endHold();holdOrigin={x:e.clientX,y:e.clientY};
+  holdTimer=setTimeout(()=>{endHold();openManage();},10000);
+});
+window.addEventListener('pointermove',e=>{if(holdOrigin&&Math.hypot(e.clientX-holdOrigin.x,e.clientY-holdOrigin.y)>12)endHold();});
+for(const event of ['pointerup','pointercancel','blur'])window.addEventListener(event,endHold);
+$('brand').addEventListener('contextmenu',e=>e.preventDefault());
+$('restoreYes').addEventListener('click',()=>{
+  const id=restoreId;if(id===null)return;
+  entries=read();
+  if(!available||!entries.some(e=>e.id===id)){$('restoreConfirm').close();render();openManage();return;}
+  const updated=entries.filter(e=>e.id!==id);
+  try{localStorage.setItem(KEY,JSON.stringify(updated));}catch(e){
+    $('restoreTitle').textContent='保存できませんでした。';return;
+  }
+  entries=updated;restoreId=null;$('restoreConfirm').close();$('manage').close();render();
+  $('status').textContent='No. '+fmt(id)+' を未使用に戻しました。';
+  $('status').classList.add('visible');setTimeout(()=>$('status').classList.remove('visible'),3000);
+});
+$('restoreConfirm').addEventListener('close',()=>{restoreId=null;});
+
+</script>
+</body></html>
